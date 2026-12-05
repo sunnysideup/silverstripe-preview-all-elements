@@ -8,11 +8,12 @@
 [![License](https://poser.pugx.org/sunnysideup/preview-all-elements/license)](https://packagist.org/packages/sunnysideup/preview-all-elements)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/preview-all-elements/d/monthly)](https://packagist.org/packages/sunnysideup/preview-all-elements)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/preview-all-elements/classes.xhtml)
+go to any page with elements and add the following get variables:
+`?previewall=1&flush=all`. This only works in a `dev` and `test` environment.
+
+By default it will load up to a max number of elements, sorted randomly.
 
 ## Requirements
 
